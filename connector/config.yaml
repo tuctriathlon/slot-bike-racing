@@ -1,0 +1,11 @@
+cars:
+  - name: 'Car 1'
+    sensors: 'CA:21:90:3A:AC:41'
+    gpio_pin: 3
+    wheel_size: 0.7
+#  - name: 'Car 2'
+#    sensors: 'mac_address'
+#    gpio_pin: 5
+conversion:
+  method: 'linear'
+  max: 50
